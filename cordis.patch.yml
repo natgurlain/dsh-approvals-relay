@@ -1,0 +1,15 @@
+# Approval cards that reach you, for DeepSeek Harness.
+#
+# `dsh plugin add` registers this package's `dsh.bundle` manifest, so the
+# plugin mounts without an extra command-line option. It only watches DSH's
+# approval cards and never answers one. Phone pushes stay off until you set an
+# ntfy topic. The README lists every setting.
+
+- insert:
+    - id: approvals-relay
+      name: '@natgurlain/dsh-approvals-relay'
+      config:
+        notify: away
+        awayMinutes: 5
+        waitSeconds: 30
+        mac: true
