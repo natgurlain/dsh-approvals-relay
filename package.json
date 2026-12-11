@@ -1,7 +1,7 @@
 {
   "name": "@natgurlain/dsh-approvals-relay",
   "description": "Approval cards for DeepSeek Harness that reach you: a subagent's approval asked in the lead conversation, and a Mac or phone notification for every card while you are away",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Nat Gurlain",
   "license": "MIT",
   "homepage": "https://github.com/natgurlain/dsh-approvals-relay#readme",
@@ -26,7 +26,7 @@
   "packageManager": "pnpm@11.7.0",
   "engines": {
     "node": ">=24.9.0",
-    "dsh": ">=0.2.3-alpha.4 <0.3.0-0"
+    "dsh": ">=0.2.3-alpha.4 <0.4.0-0"
   },
   "dsh": {
     "manifestVersion": 1,
